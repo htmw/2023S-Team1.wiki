@@ -117,10 +117,9 @@ social distancing detection model using above algorithm and architecture.
 
 ## Sprint Burnout Chart and Complete Tasks
 
-1.<a href="/htmw/2023S-Team2/blob/main/Documents/stressout%20sprint1%20burndown%20chart.pdf"> Sprint 1 Completed Tasks</a>
 
 ## Team Work Agreement
-<a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.pdf">Team Working Agreement as PDF</a> **|** <a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx">Team Working Agreement as World Document</a>
+<a href="[/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx](https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.docx)">Team Working Agreement as Word Document</a>
 
 
 
