@@ -108,3 +108,27 @@ social distancing detection model using above algorithm and architecture.
 
 # CS691 Deliverables
 ## Presentations (Sprint Reviews)
+
+
+1a) <a href="https://www.youtube.com/watch?v=dJ9B1wh4P10">Watch Deliverable 1 Presentation Video</a>
+<br>1b) <a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Computer%20Science%20Project%20I%20CS691.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+       
+
+
+## Sprint Burnout Chart and Complete Tasks
+
+1.<a href="/htmw/2023S-Team2/blob/main/Documents/stressout%20sprint1%20burndown%20chart.pdf"> Sprint 1 Completed Tasks</a>
+
+## Team Work Agreement
+<a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.pdf">Team Working Agreement as PDF</a> **|** <a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx">Team Working Agreement as World Document</a>
+
+
+
+***
+
+
+
+
+### Sprint 2
+### Sprint 3
+### Sprint 4
