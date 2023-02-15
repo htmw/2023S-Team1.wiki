@@ -27,4 +27,84 @@ The ongoing Coronavirus disease (COVID-19) outbreak has driven health to the top
 </tbody>
 </table>
 
+***
 
+# Project Design
+
+YOLO (‘You Only Look Once’) is known to be one of the fastest object detection algorithms with a nice balance between speed and accuracy, making it useful for real-time detection. 
+YOLO v3 is used in our solution
+
+We are using the centroid tracking alogorithm is a step-by-step procedure of 
+
+Analysing  the frame and create bounding box coordinates and compute centroids of each frame.
+
+Calculating the Euclidean distance between new bounding boxes and existing objects.
+
+Updating the object coordinates.
+
+Registering newly found objects by assigning a new object ID.
+
+Deregistering old objects when it is out of frame.
+
+We are developing three models, they are face mask detection model, people tracker model and 
+social distancing detection model using above algorithm and architecture.
+
+***
+
+# Languages and Tools
+
+<table align="center" role="table">
+    <tbody>
+        <tr>
+        </tr>
+        </tbody>
+        <caption>
+            <h2>
+                <a id="user-content-coding-languges" class="anchor" aria-hidden="true" href="#coding-languges">
+                    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z">
+                        </path>
+                    </svg>
+                </a>Coding languges
+            </h2>
+        </caption>
+    <tbody>
+        <tr>
+            <td>
+                <a href="https://www.python.org/" rel="nofollow"><img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" height="100" width="100"></a><br>Python<br>
+            </td>
+            <td>
+                <a href="https://www.javascript.com/" rel="nofollow"><img src="https://github.com/BrewingTechnologies/QuickLearning/raw/main/Languages%20and%20Tools/javascript.jpg" height="100" width="100"></a><br>JavaScript<br>
+            </td>
+            <td>
+                <a href="https://html.com/html5/" rel="nofollow"><img src="https://github.com/BrewingTechnologies/QuickLearning/raw/main/Languages%20and%20Tools/html.jpg" height="100" width="100"></a><br>HTML5<br>
+            </td>
+            <td>
+                <a href="https://en.wikipedia.org/wiki/CSS" rel="nofollow"><img src="https://github.com/BrewingTechnologies/QuickLearning/raw/main/Languages%20and%20Tools/css.jpg" height="100" width="100"></a><br>CSS<br>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+
+    
+
+<table align="center" role="table">
+<tbody><tr>
+</tr></tbody><caption><h2><a id="user-content-tools" class="anchor" aria-hidden="true" href="#tools"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Tools</h2></caption>
+    <tbody><tr>
+    <td align="center" valign="center">
+<a href="https://code.visualstudio.com/" rel="nofollow"><img src="https://github.com/BrewingTechnologies/QuickLearning/raw/main/Languages%20and%20Tools/visual%20studio%20code.jpg" height="100" width="100"></a><br>Visual Studio Code<br>
+</td>
+    <td align="centre" valign="center">
+<a href="https://github.com/"><img src="https://github.com/BrewingTechnologies/QuickLearning/raw/main/Languages%20and%20Tools/github.jpg" height="100" width="100"></a><br>GitHub <br>
+</td>
+</tr>
+</tbody></table>
+<br><br><br><br>
+
+***
+
+
+# CS691 Deliverables
+## Presentations (Sprint Reviews)
