@@ -110,7 +110,7 @@ social distancing detection model using above algorithm and architecture.
 ## Presentations (Sprint Reviews)
 
 
-1a) <a href="">Watch Deliverable 1 Presentation Video</a>
+1a) <a href="https://www.youtube.com/watch?v=jTly68B8w6g">Watch Deliverable 1 Presentation Video</a>
 <br>1b) <a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Computer%20Science%20Project%20I%20CS691.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
        
 
