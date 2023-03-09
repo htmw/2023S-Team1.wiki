@@ -103,7 +103,7 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 ### Sprint 2
 
 ***
-2 a) <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/Project%20deliverable%202.mp4">Watch Deliverable 2 Presentation Video</a>
+2 a) <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/2nd%20deliverable.mp4">Watch Deliverable 2 Presentation Video</a>
 <br>2 b) <a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-2_Presentation_ppt.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br>2 c) <a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-2_Presentation_ppt.pdf">Download Deliverable 2 Presentation Slides as PDF</a>
 <br>2 d) <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/Live%20Demo%201.mp4">Live Demo Video</a>
