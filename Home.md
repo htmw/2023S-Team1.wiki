@@ -98,25 +98,7 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 1a) <a href="https://www.youtube.com/watch?v=jTly68B8w6g">Watch Deliverable 1 Presentation Video</a>
 <br>1b) <a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Computer%20Science%20Project%20I%20CS691.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
        
-
-
-## Sprint Burnout Chart and Complete Tasks
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint1.burntdownchart.png">Sprint1 Burndown chart</a> <br>
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint2_Burntdownchart.png">Sprint2 Burndown chart</a>
-
-## Retrospectives
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint1_Retrospective.jpg">Sprint1 Retrospective</a> <br>
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint2_Retrospective.jpg">Sprint2 Retrospective</a>
-
-## Team Work Agreement
-<a href="[/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx](https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.docx)">Team Working Agreement as Word Document</a>
-
-
-
 ***
-
-
-
 
 ### Sprint 2
 
@@ -128,3 +110,14 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 
 ### Sprint 3
 ### Sprint 4
+
+### Sprint Burnout Chart and Complete Tasks
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint1.burntdownchart.png">Sprint1 Burndown chart</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint2_Burntdownchart.png">Sprint2 Burndown chart</a>
+
+### Retrospectives
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint1_Retrospective.jpg">Sprint1 Retrospective</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint2_Retrospective.jpg">Sprint2 Retrospective</a>
+
+### Team Work Agreement
+<a href="[/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx](https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.docx)">Team Working Agreement as Word Document</a>
