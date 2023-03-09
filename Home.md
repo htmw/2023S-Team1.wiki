@@ -123,6 +123,11 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 <a href="[/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx](https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.docx)">Team Working Agreement as Word Document</a>
 
 ***
+### Diagrams
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/ArchitectureDiagram1.jpg">Conceptual Architecture Diagram</a>|<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/ArchitectureDiagram2.jpg">Sequential Architecture Diagram</a>
+
+
+***
 ## Additional Project Artifacts
 ### Product Personas
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Personas/Persona1.jpg">Persona1-Christiana</a> <br>
