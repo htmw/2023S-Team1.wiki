@@ -101,11 +101,11 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 
 
 ## Sprint Burnout Chart and Complete Tasks
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint1.burntdownchart.png">Sprint1 Burndown chart</a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint1.burntdownchart.png">Sprint1 Burndown chart</a> <br>
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint2_Burntdownchart.png">Sprint2 Burndown chart</a>
 
 ## Retrospectives
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint1_Retrospective.jpg">Sprint1 Retrospective</a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint1_Retrospective.jpg">Sprint1 Retrospective</a> <br>
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint2_Retrospective.jpg">Sprint2 Retrospective</a>
 
 ## Team Work Agreement
