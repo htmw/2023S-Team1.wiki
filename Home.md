@@ -125,9 +125,9 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 ***
 ## Additional Project Artifacts
 ### Product Personas
-<a href="[/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx](https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.docx)">Persona1</a> <br>
-<a href="[/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx](https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.docx)">Persona2</a> <br>
-<a href="[/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx](https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.docx)">Persona3</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Personas/Persona1.jpg">Persona1-Christiana</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Personas/Persona2.jpg">Persona2-Maddy</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Personas/Persona3.jpg">Persona3-Sourabh</a> <br>
 
 ## User Stories
 <a href="https://github.com/htmw/2023S-Team1/tree/main/Documents/User%20Stories">Download userstories as excel workbook</a>
