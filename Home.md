@@ -31,23 +31,8 @@ The ongoing Coronavirus disease (COVID-19) outbreak has driven health to the top
 
 # Project Design
 
-YOLO (‘You Only Look Once’) is known to be one of the fastest object detection algorithms with a nice balance between speed and accuracy, making it useful for real-time detection. 
-YOLO v3 is used in our solution
-
-We are using the centroid tracking alogorithm is a step-by-step procedure of 
-
-Analysing  the frame and create bounding box coordinates and compute centroids of each frame.
-
-Calculating the Euclidean distance between new bounding boxes and existing objects.
-
-Updating the object coordinates.
-
-Registering newly found objects by assigning a new object ID.
-
-Deregistering old objects when it is out of frame.
-
-We are developing three models, they are face mask detection model, people tracker model and 
-social distancing detection model using above algorithm and architecture.
+After user installs and start the application, Application will exchange anonymous bluetooth beacons that
+conatians a unique key.Proximity is classified using bluetooth RSSI values and users are alerted if recommended distance is not maintained.Each user save local anonymus data about people whom they encountered.Once Infected users update their status as positive in the application, The application regularly downloads the database of infected users and crosscheck for matching keys in local database.If there is a matching result in the local database user will receive a notification.
 
 ***
 
