@@ -121,3 +121,23 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 
 ### Team Work Agreement
 <a href="[/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx](https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.docx)">Team Working Agreement as Word Document</a>
+
+***
+## Additional Project Artifacts
+###Product Personas
+<a href="[/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx](https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.docx)">Persona1</a>
+<a href="[/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx](https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.docx)">Persona2</a>
+<a href="[/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx](https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.docx)">Persona3</a>
+
+##User Stories
+<a href="https://github.com/htmw/2023S-Team1/tree/main/Documents/User%20Stories">Download userstories as excel workbook</a>
+
+##Acceptance Criteria
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Acceptance%20Criteria/Acceptance%20Criteria.xlsx">Download Acceptance criteria as excel workbook</a>
+
+##Application Test Cases
+<a href="https://github.com/htmw/2023S-Team1/tree/main/Documents/Test%20Cases">Download Application Testcases as excel workbook</a>
+
+
+
+
