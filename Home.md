@@ -126,7 +126,7 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 ### Sprint Burnout Chart and Complete Tasks
 <a href="C:\Users\sindh\OneDrive\Desktop\2023S-Team1\Documents\Burndown Chart\Sprint1_Burntdownchart.png">Sprint1 Burndown chart</a> <br>
 <a href="C:\Users\sindh\OneDrive\Desktop\2023S-Team1\Documents\Burndown Chart\Sprint2_Burntdownchart.png">Sprint2 Burndown chart</a> <br>
-<a href="C:\Users\sindh\OneDrive\Desktop\2023S-Team1\Documents\Burndown Chart\Sprint3_Burndownchart.jpg"">Sprint3 Burndown chart</a> <br>
+<a href="C:\Users\sindh\OneDrive\Desktop\2023S-Team1\Documents\Burndown Chart\Sprint3_Burndownchart.jpg">Sprint3 Burndown chart</a> <br>
 
 ### Retrospectives
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint1_Retrospective.jpg">Sprint1 Retrospective</a> <br>
