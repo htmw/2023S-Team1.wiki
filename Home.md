@@ -106,7 +106,9 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 # CS691 Deliverables
 ## Presentations (Sprint Reviews)
 
+### Sprint 1
 
+***
 1a) <a href="https://www.youtube.com/watch?v=jTly68B8w6g">Watch Deliverable 1 Presentation Video</a>
 <br>1b) <a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Computer%20Science%20Project%20I%20CS691.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
        
@@ -121,6 +123,13 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 <br>2 d) <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/Live%20Demo%201.mp4">Live Demo Video</a>
 
 ### Sprint 3
+
+***
+3 a) <a href="https://youtu.be/GvqIN6puwFI">Watch Deliverable 3 Presentation Video</a>|<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_deliverable-3.mp4">Click here to download the mp4 file
+<br>3 b) <a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team1/blob/main/Documents/TECHNOCRATS_Deliverable-3_Presentation.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br>3 c) <a id="user-content-raw-url" href="">Download Deliverable 3 Presentation Slides as PDF</a>
+<br>3 d) <a href="httphttps://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-2_Presentation_ppt.pdfs://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/Live%20Demo%201.mp4">Live Demo Video</a>
+
 ### Sprint 4
 
 ### Sprint Burnout Chart and Complete Tasks
