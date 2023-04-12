@@ -117,7 +117,7 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 ### Sprint 2
 
 ***
-2 a) <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/2nd%20deliverable.mp4">Watch Deliverable 2 Presentation Video</a>
+2 a) <a href="https://youtu.be/GvqIN6puwFI">Watch Deliverable 2 Presentation Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/2nd%20deliverable.mp4">click here to download mp4 file </a>
 <br>2 b) <a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-2_Presentation_ppt.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br>2 c) <a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-2_Presentation_ppt.pdf">Download Deliverable 2 Presentation Slides as PDF</a>
 <br>2 d) <a href="https://youtu.be/azFbOCSKxrg">Watch Live Demo Video</a>|<a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/Live%20Demo%201.mp4">Click here to download mp4 file</a>
@@ -125,7 +125,7 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 ### Sprint 3
 
 ***
-3 a) <a href="https://youtu.be/GvqIN6puwFI">Watch Deliverable 3 Presentation Video</a>|<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_deliverable-3.mp4">Click here to download the mp4 file
+3 a) <a href="https://youtu.be/RNtpUXxEdbc">Watch Deliverable 3 Presentation Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_deliverable-3.mp4">Click here to download the mp4 file
 <br>3 b) <a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team1/blob/main/Documents/TECHNOCRATS_Deliverable-3_Presentation.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br>3 c) <a id="user-content-raw-url" href="">Download Deliverable 3 Presentation Slides as PDF</a>
 <br>3 d) <a href="https://youtu.be/i0pLaSQ2f4U">Live Demo Video</a>|<a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/Live%20demo_Deliverable3.mp4">Click here to download mp4 file</a>
@@ -143,11 +143,11 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint3_Retrospective.png">Sprint3 Retrospective</a>
 
 ### Team Work Agreement
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.pdf">Team Working Agreement as pdf</a>|<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.pdf">Team Working Agreement as pdf</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 ***
 ### Diagrams
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/ArchitectureDiagram1.jpg">Conceptual Architecture Diagram</a>|<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/ArchitectureDiagram2.jpg">Sequential Architecture Diagram</a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/ArchitectureDiagram1.jpg">Conceptual Architecture Diagram</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/ArchitectureDiagram2.jpg">Sequential Architecture Diagram</a>
 
 
 ***
