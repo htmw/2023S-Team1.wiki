@@ -158,13 +158,17 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Personas/Persona3.jpg">Persona3-Sourabh</a> <br>
 
 ## User Stories
-<a href="https://github.com/htmw/2023S-Team1/tree/main/Documents/User%20Stories">Download userstories as excel workbook</a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/User%20Stories/Technocrats_Product_Backlog_Tables.pdf">view userstories as pdf</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/User%20Stories/Technocrats_Product_Backlog_Tables.docx">Download userstories </a>
 
 ## Acceptance Criteria
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Acceptance%20Criteria/Acceptance%20Criteria.xlsx">Download Acceptance criteria as excel workbook</a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Acceptance%20Criteria/Technocrats_ACCEPTANCE%20CRITERIA%20TABLE.pdf"> view Acceptance criteria as pdf</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Acceptance%20Criteria/Technocrats_ACCEPTANCE%20CRITERIA%20TABLE.docx">Download Acceptance criteria </a>
 
 ## Application Test Cases
-<a href="https://github.com/htmw/2023S-Team1/tree/main/Documents/Test%20Cases">Download Application Testcases as excel workbook</a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/Technocrats_Test%20Cases.pdf"> view Application Testcases as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/Technocrats_Test%20Cases.docx">Download Application Testcases </a>
+
+## Technical Paper
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats_Deliverable-3_Armor_Application_Technical_Paper%20(1).pdf"> view Technical Paper as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats_Deliverable-3_Armor_Application_Technical_Paper%20(1).docx">Download Technical Paper </a>
+
 
 
 
