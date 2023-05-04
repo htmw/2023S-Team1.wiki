@@ -174,7 +174,7 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/TestCasesCumulative.pdf"> View Application Testcases as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/TestCasesCumulative.docx">Download Application Testcases </a>
 
 ## Technical Paper
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats_Deliverable-3_Armor_Application_Technical_Paper%20(1).pdf"> View Technical Paper as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats_Deliverable-3_Armor_Application_Technical_Paper%20(1).docx">Download Technical Paper </a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats%20Tech%20PAPER1.pdf"> View Technical Paper as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats%20Tech%20PAPER1.docx">Download Technical Paper </a>
 
 
 
