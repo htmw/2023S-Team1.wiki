@@ -132,22 +132,29 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 
 ### Sprint 4
 
+***
+4 a) <a href="https://www.youtube.com/watch?v=9RLj2oz7_sc&ab_channel=CS691_Team1">Watch Deliverable 4 Presentation Video</a>
+<br>4 b) <a id="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-4_Armor_Application.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
+<br>4 c) <a id="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-4_Armor_Application.pdf">Download Deliverable 3 Presentation Slides as PDF</a>
+<br>4 d) <a href="https://www.youtube.com/watch?v=uUZ6D5YYpnQ&ab_channel=CS691_Team1">Live Demo Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/Live%20Demo%20Sprint-4.mp4">Click here to download mp4 file</a>
+
 ### Sprint Burnout Chart and Complete Tasks
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint1_Burntdownchart.png">Sprint1 Burndown chart</a> <br>
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint2_Burntdownchart.png">Sprint2 Burndown chart</a> <br>
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint3_Burndownchart.jpg">Sprint3 Burndown chart</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint4_Burndownchart.png">Sprint4 Burndown chart</a> <br>
 
 ### Retrospectives
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint1_Retrospective.jpg">Sprint1 Retrospective</a> <br>
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint2_Retrospective.jpg">Sprint2 Retrospective</a> <br>
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint3_Retrospective.png">Sprint3 Retrospective</a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint3_Retrospective.png">Sprint3 Retrospective</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint4_Retrospective.png">Sprint4 Retrospective</a> <br>
 
 ### Team Work Agreement
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.pdf">Team Working Agreement as pdf</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 ***
 ### Diagrams
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/ArchitectureDiagram1.jpg">Conceptual Architecture Diagram</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/ArchitectureDiagram2.jpg">Sequential Architecture Diagram</a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/conceptual%20architecure%20diagram.png">Conceptual Architecture Diagram</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/ArchitectureDiagram2.jpg">Sequential Architecture Diagram</a>
 
 
 ***
@@ -158,13 +165,13 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Personas/Persona3.jpg">Persona3-Sourabh</a> <br>
 
 ## User Stories
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/User%20Stories/Technocrats_Product_Backlog_Tables.pdf"> View Userstories as pdf</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/User%20Stories/Technocrats_Product_Backlog_Tables.docx">Download Userstories </a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/User%20Stories/USER%20STORIES%20CUMULATIVE.pdf"> View Userstories as pdf</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/User%20Stories/USER%20STORIES%20CUMULATIVE.docx">Download Userstories </a>
 
 ## Acceptance Criteria
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Acceptance%20Criteria/Technocrats_ACCEPTANCE%20CRITERIA%20TABLE.pdf"> View Acceptance criteria as pdf</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Acceptance%20Criteria/Technocrats_ACCEPTANCE%20CRITERIA%20TABLE.docx">Download Acceptance criteria </a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Acceptance%20Criteria/AccpetanceCriteriaFinal.pdf"> View Acceptance criteria as pdf</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Acceptance%20Criteria/AccpetanceCriteriaFinal.docx">Download Acceptance criteria </a>
 
 ## Application Test Cases
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/Technocrats_Test%20Cases.pdf"> View Application Testcases as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/Technocrats_Test%20Cases.docx">Download Application Testcases </a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/TestCasesCumulative.pdf"> View Application Testcases as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/TestCasesCumulative.docx">Download Application Testcases </a>
 
 ## Technical Paper
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats_Deliverable-3_Armor_Application_Technical_Paper%20(1).pdf"> View Technical Paper as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats_Deliverable-3_Armor_Application_Technical_Paper%20(1).docx">Download Technical Paper </a>
