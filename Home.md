@@ -133,7 +133,7 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 ### Sprint 4
 
 ***
-4 a) <a href="https://www.youtube.com/watch?v=9RLj2oz7_sc&ab_channel=CS691_Team1">Watch Deliverable 4 Presentation Video</a>
+4 a) <a href="https://youtu.be/FkanI-qJoQM">Watch Deliverable 4 Presentation Video</a>
 <br>4 b) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-4_Armor_Application.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 <br>4 c) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-4_Armor_Application.pdf">Download Deliverable 3 Presentation Slides as PDF</a>
 <br>4 d) <a href="https://www.youtube.com/watch?v=uUZ6D5YYpnQ&ab_channel=CS691_Team1">Live Demo Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/Live%20Demo%20Sprint-4.mp4">Click here to download mp4 file</a>
