@@ -141,23 +141,23 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 ### Sprint 5
 
 ***
-4 a) <a href="https://youtu.be/FkanI-qJoQM">Watch Deliverable 4 Presentation Video</a>
-<br>4 b) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-4_Armor_Application.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
-<br>4 c) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-4_Armor_Application.pdf">Download Deliverable 5 Presentation Slides as PDF</a>
-<br>4 d) <a href="https://www.youtube.com/watch?v=uUZ6D5YYpnQ&ab_channel=CS691_Team1">Live Demo Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/Live%20Demo%20Sprint-4.mp4">Click here to download mp4 file</a>
+5 a) <a href="https://youtu.be/FkanI-qJoQM">Watch Deliverable 4 Presentation Video</a>
+<br>5 b) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-4_Armor_Application.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
+<br>5 c) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-4_Armor_Application.pdf">Download Deliverable 5 Presentation Slides as PDF</a>
+<br>5 d) <a href="https://www.youtube.com/watch?v=uUZ6D5YYpnQ&ab_channel=CS691_Team1">Live Demo Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/Live%20Demo%20Sprint-4.mp4">Click here to download mp4 file</a>
 
 ### Sprint Burnout Chart and Complete Tasks
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint2_Burntdownchart.png">Sprint2 Burndown chart</a> <br>
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint3_Burndownchart.jpg">Sprint3 Burndown chart</a> <br>
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint4_Burndownchart.png">Sprint4 Burndown chart</a> <br>
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint4_Burndownchart.png">Sprint5 Burndown chart</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/sprint5_BurndownChart.png">Sprint5 Burndown chart</a> <br>
 
 ### Retrospectives
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint1_Retrospective.jpg">Sprint1 Retrospective</a> <br>
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint2_Retrospective.jpg">Sprint2 Retrospective</a> <br>
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint3_Retrospective.png">Sprint3 Retrospective</a> <br>
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint4_Retrospective.png">Sprint4 Retrospective</a> <br>
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint4_Retrospective.png">Sprint5 Retrospective</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint5_Retrospective.png">Sprint5 Retrospective</a> <br>
 
 
 ### Team Work Agreement
@@ -185,7 +185,7 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/TestCasesCumulative.pdf"> View Application Testcases as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/TestCasesCumulative.docx">Download Application Testcases </a>
 
 ## Technical Paper
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats%20Tech%20PAPER1.pdf"> View Technical Paper as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats%20Tech%20PAPER1.docx">Download Technical Paper </a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats_Deliverable5_Tech%20Paper.pdf"> View Technical Paper as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats_Deliverable5_Tech%20Paper.docx">Download Technical Paper </a>
 
 
 
