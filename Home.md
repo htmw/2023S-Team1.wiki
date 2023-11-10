@@ -148,11 +148,23 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 <br>5 e) <a href="https://github.com/htmw/2023S-Team1/blob/main/src.zip">Click here to Download Source code</a>
 <br>5 f) <a href="https://github.com/htmw/2023S-Team1/blob/main/app-debug.apk">Download application APK File</a>
 
+### Sprint 6
+
+***
+6 a) <a href="https://youtu.be/_pr6YJq6kf8">Watch Deliverable 6 Presentation Video</a> | <a href=" ">Click here to download mp4 file</a>
+<br>6 b) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-6_Armor_Application_%20(1).pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
+<br>6 c) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-6_Armor_Application_.pdf">Download Deliverable 6 Presentation Slides as PDF</a>
+<br>6 d) <a href="https://youtu.be/PLopfX2KV5c">Live Demo Video</a> | <a href=" ">Click here to download mp4 file</a>
+<br>6 e) <a href="https://github.com/htmw/2023S-Team1/blob/main/src.zip">Click here to Download Source code</a>
+<br>6 f) <a href="https://github.com/htmw/2023S-Team1/blob/main/app-debug-Sprint6.apk">Download application APK File</a>
+
 ### Sprint Burnout Chart and Complete Tasks
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint2_Burntdownchart.png">Sprint2 Burndown chart</a> <br>
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint3_Burndownchart.jpg">Sprint3 Burndown chart</a> <br>
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint4_Burndownchart.png">Sprint4 Burndown chart</a> <br>
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/sprint5_BurndownChart.png">Sprint5 Burndown chart</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint6_Burndownchart.png">Sprint6 Burndown chart</a> <br>
+
 
 ### Retrospectives
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint1_Retrospective.jpg">Sprint1 Retrospective</a> <br>
@@ -160,6 +172,8 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint3_Retrospective.png">Sprint3 Retrospective</a> <br>
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint4_Retrospective.png">Sprint4 Retrospective</a> <br>
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint5_Retrospective.png">Sprint5 Retrospective</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Retrospective/Sprint6_Retrospective.png">Sprint6 Retrospective</a> <br>
+
 
 
 ### Team Work Agreement
@@ -167,7 +181,7 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 
 ***
 ### Diagrams
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/conceptual%20architecure%20diagram.png">Conceptual Architecture Diagram</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/ArchitectureDiagram2.jpg">Sequential Architecture Diagram</a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/conceptual%20architecure%20diagram.png">Conceptual Architecture Diagram</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/ArchitectureDiagram2.jpg">Sequential Architecture Diagram</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/SequenceDiagram.png">Sequence Diagram</a>
 
 
 ***
