@@ -192,16 +192,16 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Personas/Persona3.jpg">Persona3-Sourabh</a> <br>
 
 ## User Stories
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/User%20Stories/USER%20STORIES%20sprint%205.pdf"> View Userstories as pdf</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/User%20Stories/USER%20STORIES%20sprint%205.docx">Download Userstories </a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/User%20Stories/USER%20STORIES%20sprint%206.pdf"> View Userstories as pdf</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/User%20Stories/USER%20STORIES%20sprint%206.docx">Download Userstories </a>
 
 ## Acceptance Criteria
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Acceptance%20Criteria/AccpetanceCriteria%20sprint%205%20.pdf"> View Acceptance criteria as pdf</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Acceptance%20Criteria/AccpetanceCriteria%20sprint%205.docx">Download Acceptance criteria </a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Acceptance%20Criteria/AccpetanceCriteria%20sprint%206.pdf"> View Acceptance criteria as pdf</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Acceptance%20Criteria/AccpetanceCriteria%20sprint%206.docx">Download Acceptance criteria </a>
 
 ## Application Test Cases
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/TestCases%20sprint%205.pdf"> View Application Testcases as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/TestCases%20sprint%205.docx">Download Application Testcases </a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/TestCases%20sprint%206%20(1).pdf"> View Application Testcases as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/TestCases%20sprint%206%20(1).docx">Download Application Testcases </a>
 
 ## Technical Paper
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats_Deliverable5_Tech%20Paper.pdf"> View Technical Paper as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats_Deliverable5_Tech%20Paper.docx">Download Technical Paper </a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats%20Tech%20PAPER%20sprint-6.pdf"> View Technical Paper as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats%20Tech%20PAPER%20sprint-6.docx">Download Technical Paper </a>
 
 
 
