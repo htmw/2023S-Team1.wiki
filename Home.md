@@ -151,7 +151,7 @@ conatians a unique key.Proximity is classified using bluetooth RSSI values and u
 ### Sprint 6
 
 ***
-6 a) <a href="https://youtu.be/_pr6YJq6kf8">Watch Deliverable 6 Presentation Video</a> | <a href=" ">Click here to download mp4 file</a>
+6 a) <a href="https://youtu.be/_pr6YJq6kf8">Watch Deliverable 6 Presentation Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/PresentationVideo%20Sprint6.mp4">Click here to download mp4 file</a>
 <br>6 b) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-6_Armor_Application_%20(1).pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
 <br>6 c) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-6_Armor_Application_.pdf">Download Deliverable 6 Presentation Slides as PDF</a>
 <br>6 d) <a href="https://youtu.be/PLopfX2KV5c">Live Demo Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/Demo%20video_Sprint6%20(1).mp4">Click here to download mp4 file</a>
