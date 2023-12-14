@@ -1,4 +1,5 @@
 # Covid-19 Safety Protocol Tracker
+![](https://github.com/htmw/2023S-Team1/blob/main/Team%20Images/img1.png)
 
 ***
 # Project Description
