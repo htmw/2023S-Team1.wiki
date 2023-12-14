@@ -1,6 +1,6 @@
 # Covid-19 Safety Protocol Tracker
 <p align="center">
-<img src="https://github.com/htmw/2023S-Team1/blob/main/Team%20Images/img1.png" height="500" width="700">
+<img src="https://github.com/htmw/2023S-Team1/blob/main/Team%20Images/img1.png" height="500" width="600">
 </p>
 
 
