@@ -36,7 +36,7 @@ Our product is focused on COVID-19 safety Protocols. It is designed to ensure th
 
 ***
 
-# UserInterface
+# User Interface
 
 ### Onborading
 
