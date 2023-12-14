@@ -224,7 +224,7 @@ A user can access the menu which on the top right corner of home screen and go t
 ### Sprint 7
 
 ***
-7 a) <a href="https://youtu.be/_pr6YJq6kf8">Watch Deliverable 7 Presentation Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/PresentationVideo%20Sprint6.mp4">Click here to download mp4 file</a>
+7 a) <a href="https://youtu.be/E25iODHIkWA">Watch Deliverable 7 Presentation Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/PresentationVideo%20Sprint6.mp4">Click here to download mp4 file</a>
 <br>7 b) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-7_Armor_Application.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
 <br>7 c) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-7_Armor_Application.pdf">Download Deliverable 7 Presentation Slides as PDF</a>
 <br>7 d) <a href="https://youtu.be/1mR6jqzTM2c">Live Demo Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/LiveDemo_Sprint7.mp4">Click here to download mp4 file</a>
