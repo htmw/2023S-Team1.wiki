@@ -41,6 +41,7 @@ Our product is focused on COVID-19 safety Protocols. It is designed to ensure th
 ### Onborading
 
 ![](https://github.com/htmw/2023S-Team1/blob/main/App%20images/welcome1.jpeg)
+![](https://github.com/htmw/2023S-Team1/blob/main/App%20images/welcome2.jpeg)
 
 
 
