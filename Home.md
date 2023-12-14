@@ -172,7 +172,7 @@ A user can access the menu which on the top right corner of home screen and go t
 ### Sprint 1
 
 ***
-1a) <a href="https://www.youtube.com/watch?v=jTly68B8w6g">Watch Deliverable 1 Presentation Video</a>
+1a) <a href="https://www.youtube.com/watch?v=jTly68B8w6g">Watch Deliverable 1 Presentation Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/2nd%20deliverable.mp4">click here to download mp4 file </a>
 <br>1b) <a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Computer%20Science%20Project%20I%20CS691.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
        
 ***
@@ -196,7 +196,7 @@ A user can access the menu which on the top right corner of home screen and go t
 ### Sprint 4
 
 ***
-4 a) <a href="https://youtu.be/FkanI-qJoQM">Watch Deliverable 4 Presentation Video</a>
+4 a) <a href="https://youtu.be/FkanI-qJoQM">Watch Deliverable 4 Presentation Video</a> 
 <br>4 b) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-4_Armor_Application.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 <br>4 c) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-4_Armor_Application.pdf">Download Deliverable 4 Presentation Slides as PDF</a>
 <br>4 d) <a href="https://www.youtube.com/watch?v=uUZ6D5YYpnQ&ab_channel=CS691_Team1">Live Demo Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/Live%20Demo%20Sprint-4.mp4">Click here to download mp4 file</a>
