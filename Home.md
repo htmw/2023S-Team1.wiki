@@ -266,16 +266,26 @@ A user can access the menu which on the top right corner of home screen and go t
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Personas/Persona3.jpg">Persona3-Sourabh</a> <br>
 
 ## User Stories
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/User%20Stories/USER%20STORIES%20sprint%206.pdf"> View Userstories as pdf</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/User%20Stories/USER%20STORIES%20sprint%206.docx">Download Userstories </a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/User%20Stories/USER%20STORIES_final.pdf"> View Userstories as pdf</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/User%20Stories/Userstories_final.xlsx">Download Userstories </a>
 
 ## Acceptance Criteria
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Acceptance%20Criteria/AccpetanceCriteria%20sprint%206.pdf"> View Acceptance criteria as pdf</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Acceptance%20Criteria/AccpetanceCriteria%20sprint%206.docx">Download Acceptance criteria </a>
 
 ## Application Test Cases
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/TestCases%20sprint%206%20(1).pdf"> View Application Testcases as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/TestCases%20sprint%206%20(1).docx">Download Application Testcases </a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/Test%20Cases(Final).pdf"> View Application Testcases as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/Test%20Cases(Final).xlsx">Download Application Testcases </a>
 
 ## Technical Paper
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats%20Tech%20PAPER%20sprint-6.pdf"> View Technical Paper as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Technocrats%20Tech%20PAPER%20sprint-6.docx">Download Technical Paper </a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Tech%20paper%20sprint-7.pdf"> View Technical Paper as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Tech%20paper%20sprint-7.docx">Download Technical Paper </a>
+
+## User Manual
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/user%20manual%20final%202.pdf"> View User Manual as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/user%20manual%20final%202.docx">Download User Manual </a>
+
+## Deployment Manual
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Deployment%20Manual.pdf"> View Deployment Manual as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Deployment%20Manual.docx">Download Deployment Manual </a>
+
+## API Documentation
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/API%20DOCUMENTATION.pdf"> View API Document as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/API%20DOCUMENTATION.docx">Download API Document </a>
+
 
 
 
