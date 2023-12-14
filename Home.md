@@ -51,14 +51,18 @@ Our product is focused on COVID-19 safety Protocols. It is designed to ensure th
 
 
 When a user first tries to install the Armor app, these 3 screens will appear in the shown order. The user can simply press the CONTINUE button on the first 2 screens and arrive at the Registration Screen. The user can enter a nickname to be used within the app and simply press the REGISTER button to complete the registration.
-* Permissions
+
+### Permissions
 Armor app requires the users to grant location access permission. When the user first launches the app, a pop-up dialog box will appear as shown in the first figure. The user can then select the Yes option which will open the phone’s settings. Then user can grant the required permission as shown in the second figure. In order to run the app, it needs phone’s Bluetooth to be turned on. If Bluetooth is not on, then a pop-up dialog as shown in the third figure will appear.
-* Home
+### Home
 A user can start the Armor scaning service by pressing the start button on the bottom right corner of the home screen. This will start a simple animation on the home screen which indicates that the bluetooth scanning is ON. The user can leave the app after this and still the application will be running in the background. If the user needs to stop the bluetooth, then he/she needs to press the pause button.
-* Alert Notifications
-* Friend List
+
+### Alert Notifications
+
+
+### Friend List
 A user can access the Friends Screen by pressing the Friends Tab on the bottom navigation bar. By pressing the add button on the bottom right corner, a user can get the Scan QR Code & Display QR Code options. Using the Scan QR Code option, a user can scan the  QR Code of a close friend and add him/her to the friendlist. Using the Display QR Code option, a user can show his/her QR Code to another person to scan. Once a user has added some friends to the friendlist, a delete button is shown at the bottom right corner if the user wants to remove someone from the list.
-* Settings
+### Settings
 A user can access the menu which on the top right corner of home screen and go to the Settings Tab on that menu. It shows few options as shown in the figure here. By pressing the Mark as COVID-19 Infected option, a user can update the Firebase database so that other app users will get Exposed Notifications if they have been in contact with you within the last 7 days.
 ***
 
