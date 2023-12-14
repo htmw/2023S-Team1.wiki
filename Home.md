@@ -38,7 +38,7 @@ Our product is focused on COVID-19 safety Protocols. It is designed to ensure th
 
 # UserInterface
 ** Onborading** 
-
+### Onborading
 
 When a user first tries to install the Armor app, these 3 screens will appear in the shown order. The user can simply press the CONTINUE button on the first 2 screens and arrive at the Registration Screen. The user can enter a nickname to be used within the app and simply press the REGISTER button to complete the registration.
 * Permissions
