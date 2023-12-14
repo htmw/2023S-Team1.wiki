@@ -222,11 +222,12 @@ A user can access the menu which on the top right corner of home screen and go t
 <br>6 f) <a href="https://github.com/htmw/2023S-Team1/blob/main/app-debug-Sprint6.apk">Download application APK File</a>
 
 ### Sprint Burnout Chart and Complete Tasks
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint2_Burntdownchart.png">Sprint2 Burndown chart</a> <br>
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint3_Burndownchart.jpg">Sprint3 Burndown chart</a> <br>
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint4_Burndownchart.png">Sprint4 Burndown chart</a> <br>
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/sprint5_BurndownChart.png">Sprint5 Burndown chart</a> <br>
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint6_Burndownchart.png">Sprint6 Burndown chart</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint2_bc.jpeg">Sprint2 Burndown chart</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint3_bc.jpeg">Sprint3 Burndown chart</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint4_bc.jpeg">Sprint4 Burndown chart</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint5_bc.jpeg">Sprint5 Burndown chart</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint6_bc.jpeg">Sprint6 Burndown chart</a> <br>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint7_bc.jpeg">Sprint7 Burndown chart</a> <br>
 
 
 ### Retrospectives
