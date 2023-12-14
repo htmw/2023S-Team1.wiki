@@ -228,6 +228,7 @@ A user can access the menu which on the top right corner of home screen and go t
 <br>7 b) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-6_Armor_Application_%20(1).pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
 <br>7 c) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-6_Armor_Application_.pdf">Download Deliverable 7 Presentation Slides as PDF</a>
 <br>7 d) <a href="https://youtu.be/PLopfX2KV5c">Live Demo Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/Demo%20video_Sprint6%20(1).mp4">Click here to download mp4 file</a>
+<br>7 d) <a href="https://youtu.be/PLopfX2KV5c">Wiki page Demo Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/Demo%20video_Sprint6%20(1).mp4">Click here to download mp4 file</a>
 <br>7 e) <a href="https://github.com/htmw/2023S-Team1/blob/main/src.zip">Click here to Download Source code</a>
 <br>7 f) <a href="https://github.com/htmw/2023S-Team1/blob/main/app-debug-Sprint6.apk">Download application APK File</a>
 
