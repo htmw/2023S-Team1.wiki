@@ -221,6 +221,16 @@ A user can access the menu which on the top right corner of home screen and go t
 <br>6 e) <a href="https://github.com/htmw/2023S-Team1/blob/main/src.zip">Click here to Download Source code</a>
 <br>6 f) <a href="https://github.com/htmw/2023S-Team1/blob/main/app-debug-Sprint6.apk">Download application APK File</a>
 
+### Sprint 7
+
+***
+7 a) <a href="https://youtu.be/_pr6YJq6kf8">Watch Deliverable 7 Presentation Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/PresentationVideo%20Sprint6.mp4">Click here to download mp4 file</a>
+<br>7 b) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-6_Armor_Application_%20(1).pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
+<br>7 c) <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technocrats_Deliverable-6_Armor_Application_.pdf">Download Deliverable 7 Presentation Slides as PDF</a>
+<br>7 d) <a href="https://youtu.be/PLopfX2KV5c">Live Demo Video</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Presentation%20Videos/Demo%20video_Sprint6%20(1).mp4">Click here to download mp4 file</a>
+<br>7 e) <a href="https://github.com/htmw/2023S-Team1/blob/main/src.zip">Click here to Download Source code</a>
+<br>7 f) <a href="https://github.com/htmw/2023S-Team1/blob/main/app-debug-Sprint6.apk">Download application APK File</a>
+
 ### Sprint Burnout Chart and Complete Tasks
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint2_bc.jpeg">Sprint2 Burndown chart</a> <br>
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Burndown%20Chart/Sprint3_bc.jpeg">Sprint3 Burndown chart</a> <br>
