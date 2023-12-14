@@ -43,7 +43,7 @@ Our product is focused on COVID-19 safety Protocols. It is designed to ensure th
 <p align="" dir="auto">
   <a target="_blank" rel="noopener noreferrer" href="https://github.com/htmw/2023S-Team1/blob/main/App%20images/welcome1.jpeg"><img src="https://github.com/htmw/2023S-Team1/blob/main/App%20images/welcome1.jpeg" alt="onboarding" width="150" style="max-width: 100%;"></a>
   <a target="_blank" rel="noopener noreferrer" href="https://github.com/htmw/2023S-Team1/blob/main/App%20images/welcome2.jpeg"><img src="https://github.com/htmw/2023S-Team1/blob/main/App%20images/welcome2.jpeg" alt="onboarding" width="150" style="max-width: 100%;"></a>
-  <a target="_blank" rel="noopener noreferrer" href="https://github.com/htmw/2023S-Team1/blob/main/App%20images/Login.jpg"><img src="https://github.com/htmw/2023S-Team1/blob/main/App%20images/Login.jpg" alt="signup" width="150" height="auto" style="max-width: 100%;"></a>
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/htmw/2023S-Team1/blob/main/App%20images/Login.jpg"><img src="https://github.com/htmw/2023S-Team1/blob/main/App%20images/Login.jpg" alt="signup" width="150" height="300" style="max-width: 100%;"></a>
 </p>
 
 
