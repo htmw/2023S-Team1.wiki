@@ -257,7 +257,7 @@ A user can access the menu which on the top right corner of home screen and go t
 
 ***
 ### Diagrams
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/conceptual%20architecure%20diagram.png">Conceptual Architecture Diagram</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/ArchitectureDiagram2.jpg">Sequential Architecture Diagram</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/SequenceDiagram.png">Sequence Diagram</a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/conceptual%20architecure%20diagram.png">Conceptual Architecture Diagram</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Architecture%20Diagrams/SequenceDiagram.png">Sequential Architecture Diagram</a> 
 
 
 ***
