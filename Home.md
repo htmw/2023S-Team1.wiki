@@ -274,7 +274,7 @@ A user can access the menu which on the top right corner of home screen and go t
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Acceptance%20Criteria/AccpetanceCriteria%20sprint%206.pdf"> View Acceptance criteria as pdf</a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Acceptance%20Criteria/AccpetanceCriteria%20sprint%206.docx">Download Acceptance criteria </a>
 
 ## Application Test Cases
-<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/Test%20Cases(Final).pdf"> View Application Testcases as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/Test%20Cases(Final).xlsx">Download Application Testcases </a>
+<a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/Test%20Cases%20.pdf"> View Application Testcases as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Test%20Cases/Test%20Cases(Final).xlsx">Download Application Testcases </a>
 
 ## Technical Paper
 <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Tech%20paper%20sprint-7.pdf"> View Technical Paper as pdf </a> | <a href="https://github.com/htmw/2023S-Team1/blob/main/Documents/Technical%20Paper/Tech%20paper%20sprint-7.docx">Download Technical Paper </a>
